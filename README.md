@@ -42,7 +42,7 @@ If you visit from one of the listed countries, you’ll be redirected to [google
 
 ## Code and Example
 
-- **Code:** [Pastebin Link](https://pastebin.com/raw/PZJZC264)  
+- **Code:** [RAW Code Link](https://github.com/4site-interactive-studios/en-florida-senate-bill-700/blob/main/redirect.js)  
 - **Example Page:** [EN Sandbox Demo](https://ca-sandbox.engagingnetworks.io/page/178851/action/1?mode=DEMO)  
 
 ---
